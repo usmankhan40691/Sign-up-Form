@@ -1,0 +1,64 @@
+
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f4f6f8; color:#1f2937; margin:0; padding:32px}
+
+    .card{
+      max-width:900px;
+      margin:24px auto;
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(39,49,66,0.08);
+      padding:28px;
+    }
+
+    h1{font-size:20px; margin:0 0 12px}
+    p.lead{margin:0 0 20px; color:#475569}
+
+    form{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:14px 20px;
+    }
+
+    label{display:block; font-size:13px; margin-bottom:6px}
+    input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"], select{
+      width:100%;
+      padding:10px 12px;
+      border:1px solid #e6e9ee;
+      border-radius:8px;
+      font-size:14px;
+      background:#fcfeff;
+    }
+
+    .full{grid-column:1/-1}
+    .radio-group{display:flex; gap:12px; align-items:center}
+    .radio-group label{margin:0; font-size:14px}
+
+    .payment-details{display:grid; grid-template-columns:repeat(2, 1fr); gap:12px}
+
+    .actions{grid-column:1/-1; display:flex; gap:10px; justify-content:flex-end; margin-top:6px}
+
+    button{
+      padding:10px 16px;
+      border-radius:10px;
+      border:0;
+      font-weight:600;
+      cursor:pointer;
+      font-size:14px;
+    }
+
+    button[type="submit"]{background:#0ea5a1; color:white}
+    button[type="reset"]{background:#e6eef0; color:#0f172a}
+
+    .hint{font-size:12px; color:#64748b}
+
+    @media (max-width:720px){
+      form{grid-template-columns:1fr}
+      .payment-details{grid-template-columns:1fr}
+      .actions{justify-content:stretch; flex-direction:column-reverse}
+      button{width:100%}
+    }
+
+    input:focus, select:focus{outline:2px solid rgba(14,165,161,0.12); border-color:#9ae6e2}
+    .required:after{content:' *'; color:#ef4444}
+    .footnote{font-size:13px; color:#94a3b8; margin-top:12px}

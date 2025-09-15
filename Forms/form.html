@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Responsive Form</title>
+  <link rel="stylesheet" href="form.css" />
+  <script src="form.js" defer></script>
+
+</head>
+<body>
+  <div class="card">
+    <h1>Sign Up Form</h1>
+    <p class="lead">Please fill all required fields. The form is responsive and accessible.</p>
+
+    <form id="signupForm" action="#" method="post" novalidate>
+      <div>
+        <label for="first" class="required">First Name</label>
+        <input id="first" name="first" type="text" placeholder="Usman" required />
+      </div>
+
+      <div>
+        <label for="last" class="required">Last Name</label>
+        <input id="last" name="last" type="text" placeholder="Khan" required />
+      </div>
+
+      <div>
+        <label for="email" class="required">Email</label>
+        <input id="email" name="email" type="email" placeholder="hello@example.com" required />
+      </div>
+
+      <div>
+        <label for="password" class="required">Password</label>
+        <input id="password" name="password" type="password" placeholder="Create a strong password" minlength="6" required />
+      </div>
+
+      <div>
+        <label for="phone" class="required">Phone Number</label>
+       <input id="phone" name="phone" type="tel" placeholder="03xx-xxxxxxx" pattern="[0-9+\-\(\) ]{7,20}" required />
+        <div class="hint">Include country code if outside Pakistan (e.g. +92...)</div>
+      </div>
+
+      <div>
+        <label for="dob" class="required">Date of Birth</label>
+        <input id="dob" name="dob" type="date" max="9999-12-31" required />
+      </div>
+
+      <div class="full">
+        <label class="required">Gender</label>
+        <div class="radio-group" role="radiogroup" aria-label="Gender">
+          <label><input type="radio" name="gender" value="male" required/> Male</label>
+          <label><input type="radio" name="gender" value="female"/> Female</label>
+          <label><input type="radio" name="gender" value="other"/> Other</label>
+        </div>
+      </div>
+
+      <div>
+        <label for="payment" class="required">Payment Method</label>
+        <select id="payment" name="payment" required>
+          <option value="">Choose payment method</option>
+          <option value="credit">Credit Card</option>
+          <option value="jazz">JazzCash</option>
+          <option value="easypaisa">Easypaisa</option>
+        </select>
+      </div>
+
+      <!-- Credit Card Details -->
+      <div class="payment-details full" id="creditDetails" aria-hidden="true" style="display:none">
+        <div>
+          <label for="ccnum" class="required">Card Number</label>
+          <input id="ccnum" name="ccnum" type="text" inputmode="numeric" placeholder="1234 1234 1234 1234" minlength="12" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px">
+          <div>
+            <label for="exp">Expiry (MM/YY)</label>
+            <input id="exp" name="exp" type="text" placeholder="09/28" />
+          </div>
+          <div>
+            <label for="cvv">CVV</label>
+            <input id="cvv" name="cvv" type="text" inputmode="numeric" maxlength="4" placeholder="123" />
+          </div>
+        </div>
+      </div>
+
+      <!-- JazzCash Details -->
+      <div class="payment-details full" id="jazzDetails" aria-hidden="true" style="display:none">
+        <div>
+          <label for="jazzName" class="required">Account Name</label>
+          <input id="jazzName" name="jazzName" type="text" placeholder="Your JazzCash account name" />
+        </div>
+        <div>
+          <label for="jazzNumber" class="required">Account Number</label>
+          <input id="jazzNumber" name="jazzNumber" type="tel" placeholder="03xx-xxxxxxx" />
+        </div>
+      </div>
+
+      <!-- Easypaisa Details -->
+      <div class="payment-details full" id="easypaisaDetails" aria-hidden="true" style="display:none">
+        <div>
+          <label for="easyName" class="required">Account Name</label>
+          <input id="easyName" name="easyName" type="text" placeholder="Your Easypaisa account name" />
+        </div>
+        <div>
+          <label for="easyNumber" class="required">Account Number</label>
+          <input id="easyNumber" name="easyNumber" type="tel" placeholder="03xx-xxxxxxx" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="reset" id="btnReset">Reset</button>
+        <button type="submit" id="btnSubmit">Submit</button>
+      </div>
+
+      <div class="footnote">By submitting you agree to our terms. This example form does not actually send data anywhere — hook up server-side handling or JavaScript as needed.</div>
+    </form>
+  </div>
+
+
+</body>
+</html>
